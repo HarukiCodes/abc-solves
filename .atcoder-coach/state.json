@@ -7,9 +7,9 @@
     "deadline": "2027-04-01"
   },
   "rating": {
-    "current": null,
+    "current": 427,
     "color": "brown",
-    "note": "正確な現在レートは未登録。/comeon の引数で教えてもらったら更新する"
+    "note": "2026-12-20 にユーザー申告（427）。緑まであと 373"
   },
   "plan": {
     "current_phase": "phase1_c_stabilize",
@@ -43,12 +43,23 @@
     "note": "初期化時のリポジトリ観察。C は 200〜214・216・217 にファイルあり。以下は空ファイル（未完了の可能性）",
     "empty_files": ["211/C.cpp", "213/C.cpp", "215/C.cpp"]
   },
-  "history": [],
+  "history": [
+    {
+      "id": "abc215_c",
+      "result": "ac",
+      "hint_level": 0,
+      "checks": 0,
+      "assigned_at": "2026-12-20",
+      "finished_at": "2026-12-20",
+      "difficulty_estimate": 400,
+      "tags": ["全探索", "順列", "next_permutation"]
+    }
+  ],
   "stats": {
-    "total_ac": 0,
-    "self_ac": 0,
+    "total_ac": 1,
+    "self_ac": 1,
     "hint_ac": 0,
     "gave_up": 0,
-    "avg_hint_level_last10": null
+    "avg_hint_level_last10": 0.0
   }
 }
