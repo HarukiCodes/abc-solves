@@ -38,7 +38,24 @@
     "adjustments": []
   },
   "current_problem": null,
-  "review_queue": [],
+  "review_queue": [
+    {
+      "id": "abc213_c",
+      "url": "https://atcoder.jp/contests/abc213/tasks/abc213_c",
+      "file": "213/C.cpp",
+      "added": "2026-12-21",
+      "due": "2026-12-25",
+      "reason": "ヒントLv2でAC。座標圧縮で「直前の値」を書き換え後に参照してWAになった"
+    },
+    {
+      "id": "abc227_c",
+      "url": "https://atcoder.jp/contests/abc227/tasks/abc227_c",
+      "file": "227/C.cpp",
+      "added": "2026-12-21",
+      "due": "2026-12-28",
+      "reason": "ヒントLv3でAC。範囲の個数計算・空範囲の扱い・ループ上限の絞り込みで詰まった"
+    }
+  ],
   "candidates_hint": {
     "note": "初期化時のリポジトリ観察。C は 200〜214・216・217 にファイルあり。以下は空ファイル（未完了の可能性）",
     "empty_files": [
@@ -88,13 +105,27 @@
         "カスタム比較",
         "辞書順"
       ]
+    },
+    {
+      "id": "abc227_c",
+      "result": "ac",
+      "hint_level": 3,
+      "checks": 3,
+      "assigned_at": "2026-12-21",
+      "finished_at": "2026-12-21",
+      "difficulty_estimate": 500,
+      "tags": [
+        "全探索",
+        "ループ上限の絞り込み",
+        "範囲の個数"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 3,
+    "total_ac": 4,
     "self_ac": 2,
-    "hint_ac": 1,
+    "hint_ac": 2,
     "gave_up": 0,
-    "avg_hint_level_last10": 0.67
+    "avg_hint_level_last10": 1.25
   }
 }
