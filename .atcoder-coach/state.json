@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "last_updated": "2026-12-20",
+  "goal": {
+    "target_color": "green",
+    "target_rating": 800,
+    "deadline": "2027-04-01"
+  },
+  "rating": {
+    "current": null,
+    "color": "brown",
+    "note": "正確な現在レートは未登録。/comeon の引数で教えてもらったら更新する"
+  },
+  "plan": {
+    "current_phase": "phase1_c_stabilize",
+    "phases": [
+      {
+        "id": "phase1_c_stabilize",
+        "period": "2026-12 〜 2027-01",
+        "focus": "ABC201〜300 の C 問題を自力で安定して解く（全探索・ソート・累積和・二分探索・map/set）"
+      },
+      {
+        "id": "phase2_d_challenge",
+        "period": "2027-02",
+        "focus": "D 問題（diff 600〜900）に挑戦。BFS/DFS・Union-Find・DP の典型を固める"
+      },
+      {
+        "id": "phase3_contest",
+        "period": "2027-03",
+        "focus": "A〜D の通し練習（バーチャル参加）と弱点の復習キュー消化"
+      }
+    ]
+  },
+  "difficulty": {
+    "target": 450,
+    "min": 200,
+    "max": 1200,
+    "adjustments": []
+  },
+  "current_problem": null,
+  "review_queue": [],
+  "candidates_hint": {
+    "note": "初期化時のリポジトリ観察。C は 200〜214・216・217 にファイルあり。以下は空ファイル（未完了の可能性）",
+    "empty_files": ["211/C.cpp", "213/C.cpp", "215/C.cpp"]
+  },
+  "history": [],
+  "stats": {
+    "total_ac": 0,
+    "self_ac": 0,
+    "hint_ac": 0,
+    "gave_up": 0,
+    "avg_hint_level_last10": null
+  }
+}
