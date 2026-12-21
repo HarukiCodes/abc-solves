@@ -119,13 +119,27 @@
         "ループ上限の絞り込み",
         "範囲の個数"
       ]
+    },
+    {
+      "id": "abc231_c",
+      "result": "ac",
+      "hint_level": 0,
+      "checks": 0,
+      "assigned_at": "2026-12-21",
+      "finished_at": "2026-12-21",
+      "difficulty_estimate": 300,
+      "tags": [
+        "ソート",
+        "二分探索",
+        "lower_bound"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 4,
-    "self_ac": 2,
+    "total_ac": 5,
+    "self_ac": 3,
     "hint_ac": 2,
     "gave_up": 0,
-    "avg_hint_level_last10": 1.25
+    "avg_hint_level_last10": 1.0
   }
 }
