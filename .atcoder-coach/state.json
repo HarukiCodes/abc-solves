@@ -32,7 +32,7 @@
     ]
   },
   "difficulty": {
-    "target": 500,
+    "target": 550,
     "min": 200,
     "max": 1200,
     "adjustments": [
@@ -40,6 +40,11 @@
         "date": "2026-12-22",
         "delta": 50,
         "reason": "abc231_c と abc296_c で自力AC（ヒントなし）が2問連続"
+      },
+      {
+        "date": "2026-12-24",
+        "delta": 50,
+        "reason": "abc257_c（ヒントLv1）と abc267_c（ヒントなし）で自力ACが2問連続"
       }
     ]
   },
@@ -167,13 +172,27 @@
         "境界の走査",
         "差分更新"
       ]
+    },
+    {
+      "id": "abc267_c",
+      "result": "ac",
+      "hint_level": 0,
+      "checks": 0,
+      "assigned_at": "2026-12-22",
+      "finished_at": "2026-12-24",
+      "difficulty_estimate": 550,
+      "tags": [
+        "累積和",
+        "差分更新",
+        "オーバーフロー"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 7,
-    "self_ac": 5,
+    "total_ac": 8,
+    "self_ac": 6,
     "hint_ac": 2,
     "gave_up": 0,
-    "avg_hint_level_last10": 0.86
+    "avg_hint_level_last10": 0.75
   }
 }
