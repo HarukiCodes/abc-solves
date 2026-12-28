@@ -201,13 +201,26 @@
         "ループ上限の絞り込み",
         "範囲の個数"
       ]
+    },
+    {
+      "id": "abc256_c",
+      "result": "ac",
+      "hint_level": 1,
+      "checks": 1,
+      "assigned_at": "2026-12-29",
+      "finished_at": "2026-12-29",
+      "difficulty_estimate": 600,
+      "tags": [
+        "全探索",
+        "自由度の削減"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 10,
-    "self_ac": 8,
+    "total_ac": 11,
+    "self_ac": 9,
     "hint_ac": 2,
     "gave_up": 0,
-    "avg_hint_level_last10": 0.6
+    "avg_hint_level_last10": 0.7
   }
 }
