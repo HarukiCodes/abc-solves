@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-29",
   "goal": {
     "target_color": "green",
     "target_rating": 800,
     "deadline": "2027-04-01"
   },
   "rating": {
-    "current": 427,
+    "current": 448,
     "color": "brown",
-    "note": "2026-12-20 にユーザー申告（427）。緑まであと 373"
+    "note": "2026-12-27 にユーザー申告（448、ABC490 参加後。前回 427）。緑まであと 352"
   },
   "plan": {
     "current_phase": "phase1_c_stabilize",
@@ -50,14 +50,6 @@
   },
   "current_problem": null,
   "review_queue": [
-    {
-      "id": "abc213_c",
-      "url": "https://atcoder.jp/contests/abc213/tasks/abc213_c",
-      "file": "213/C.cpp",
-      "added": "2026-12-21",
-      "due": "2026-12-25",
-      "reason": "ヒントLv2でAC。座標圧縮で「直前の値」を書き換え後に参照してWAになった"
-    },
     {
       "id": "abc227_c",
       "url": "https://atcoder.jp/contests/abc227/tasks/abc227_c",
@@ -186,13 +178,26 @@
         "差分更新",
         "オーバーフロー"
       ]
+    },
+    {
+      "id": "abc213_c",
+      "result": "review_ac",
+      "hint_level": 0,
+      "checks": 0,
+      "assigned_at": "2026-12-27",
+      "finished_at": "2026-12-29",
+      "difficulty_estimate": 450,
+      "tags": [
+        "座標圧縮",
+        "ソート"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 8,
-    "self_ac": 6,
+    "total_ac": 9,
+    "self_ac": 7,
     "hint_ac": 2,
     "gave_up": 0,
-    "avg_hint_level_last10": 0.75
+    "avg_hint_level_last10": 0.67
   }
 }
