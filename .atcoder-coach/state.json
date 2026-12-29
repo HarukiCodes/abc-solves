@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "goal": {
     "target_color": "green",
     "target_rating": 800,
@@ -32,7 +32,7 @@
     ]
   },
   "difficulty": {
-    "target": 600,
+    "target": 550,
     "min": 200,
     "max": 1200,
     "adjustments": [
@@ -50,11 +50,25 @@
         "date": "2026-12-29",
         "delta": 50,
         "reason": "abc213_c と abc227_c の復習がヒントなしの自力AC（2問連続）"
+      },
+      {
+        "date": "2026-12-30",
+        "delta": -50,
+        "reason": "abc226_c をヒントLv2まで出した後にギブアップ"
       }
     ]
   },
   "current_problem": null,
-  "review_queue": [],
+  "review_queue": [
+    {
+      "id": "abc226_c",
+      "url": "https://atcoder.jp/contests/abc226/tasks/abc226_c",
+      "file": "226/C.cpp",
+      "added": "2026-12-30",
+      "due": "2027-01-06",
+      "reason": "「Aには先にBが必要」は依存の矢印。必要なものに印を付けて伝える"
+    }
+  ],
   "candidates_hint": {
     "note": "初期化時のリポジトリ観察。C は 200〜214・216・217 にファイルあり。以下は空ファイル（未完了の可能性）",
     "empty_files": [
@@ -214,13 +228,28 @@
         "全探索",
         "自由度の削減"
       ]
+    },
+    {
+      "id": "abc226_c",
+      "result": "gave_up",
+      "stuck_stage": "高速化の発想（グラフ化・到達できる頂点をたどる）",
+      "hint_level": 2,
+      "checks": 3,
+      "assigned_at": "2026-12-29",
+      "finished_at": "2026-12-30",
+      "difficulty_estimate": 600,
+      "tags": [
+        "依存関係",
+        "到達判定",
+        "処理順"
+      ]
     }
   ],
   "stats": {
     "total_ac": 11,
     "self_ac": 9,
     "hint_ac": 2,
-    "gave_up": 0,
+    "gave_up": 1,
     "avg_hint_level_last10": 0.7
   }
 }
