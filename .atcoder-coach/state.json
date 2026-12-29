@@ -243,13 +243,27 @@
         "到達判定",
         "処理順"
       ]
+    },
+    {
+      "id": "abc269_c",
+      "result": "ac",
+      "hint_level": 1,
+      "checks": 1,
+      "assigned_at": "2026-12-30",
+      "finished_at": "2026-12-30",
+      "difficulty_estimate": 500,
+      "tags": [
+        "ビット演算",
+        "ビット全探索",
+        "部分集合の列挙"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 11,
-    "self_ac": 9,
+    "total_ac": 12,
+    "self_ac": 10,
     "hint_ac": 2,
     "gave_up": 1,
-    "avg_hint_level_last10": 0.7
+    "avg_hint_level_last10": 0.8
   }
 }
