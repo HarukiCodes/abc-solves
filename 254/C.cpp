@@ -1,32 +1,30 @@
 #include <algorithm>
 #include <iostream>
-#include <map>
 #include <vector>
 using namespace std;
 
 int main() {
     int n, k;
     cin >> n >> k;
-    vector<int> a(n);
-    // 同じ数でも場所が異なる場合に対処するため、mapで数ごとのposを保持
-    map<int, vector<int>> m;
+    vector<vector<int>> b(k);
     for (int i = 0; i < n; ++i) {
-        cin >> a[i];
-        m[a[i]].push_back(i);
+        int a;
+        cin >> a;
+        b[i % k].push_back(a);  // i+mkの位置にいる数字を集める
     }
-    ranges::sort(a);
-    for (int i = 0; i < n; ++i) {
-        bool swapable = false;
-        for (int p : m[a[i]]) {
-            // i番目にpから持ってこられるか
-            if ((p - i + k) % k == 0) {
-                swapable = true;
-            }
-        }
-        if (!swapable) {
+    // それぞれのグループの中では交換によりソートできる
+    for (auto& v : b) {
+        ranges::sort(v);
+    }
+    // ソート後のグループを統合した結果、昇順になるかどうか
+    int prev = b[0][0];
+    for (int i = 1; i < n; ++i) {
+        const int e = b[i % k][i / k];
+        if (e < prev) {
             cout << "No\n";
             return 0;
         }
+        prev = e;
     }
     cout << "Yes\n";
     return 0;
