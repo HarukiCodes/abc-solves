@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "goal": {
     "target_color": "green",
     "target_rating": 800,
@@ -276,11 +276,25 @@
         "文字の出現回数",
         "制約からの方針決定"
       ]
+    },
+    {
+      "id": "abc254_c",
+      "result": "ac",
+      "hint_level": 0,
+      "checks": 2,
+      "assigned_at": "2026-12-31",
+      "finished_at": "2027-01-01",
+      "difficulty_estimate": 536,
+      "tags": [
+        "添字の余り",
+        "ソート後の完成形と比較",
+        "グループ分け"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 13,
-    "self_ac": 11,
+    "total_ac": 14,
+    "self_ac": 12,
     "hint_ac": 2,
     "gave_up": 1,
     "avg_hint_level_last10": 0.5
