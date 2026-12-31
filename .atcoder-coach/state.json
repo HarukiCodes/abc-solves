@@ -72,6 +72,14 @@
       "added": "2026-12-30",
       "due": "2027-01-06",
       "reason": "「Aには先にBが必要」は依存の矢印。必要なものに印を付けて伝える"
+    },
+    {
+      "id": "abc254_c",
+      "url": "https://atcoder.jp/contests/abc254/tasks/abc254_c",
+      "file": "254/C.cpp",
+      "added": "2027-01-01",
+      "due": "2027-01-08",
+      "reason": "離れた要素だけ交換できるときは、グループごとに一番よく並べて全体を確かめる"
     }
   ],
   "candidates_hint": {
