@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "goal": {
     "target_color": "green",
     "target_rating": 800,
@@ -32,7 +32,7 @@
     ]
   },
   "difficulty": {
-    "target": 550,
+    "target": 600,
     "min": 200,
     "max": 1200,
     "adjustments": [
@@ -55,6 +55,11 @@
         "date": "2026-12-30",
         "delta": -50,
         "reason": "abc226_c をヒントLv2まで出した後にギブアップ"
+      },
+      {
+        "date": "2026-12-31",
+        "delta": 50,
+        "reason": "abc269_c（ヒントLv1）と abc249_c（ヒントなし）で自力ACが2問連続"
       }
     ]
   },
@@ -257,13 +262,27 @@
         "ビット全探索",
         "部分集合の列挙"
       ]
+    },
+    {
+      "id": "abc249_c",
+      "result": "ac",
+      "hint_level": 0,
+      "checks": 0,
+      "assigned_at": "2026-12-31",
+      "finished_at": "2026-12-31",
+      "difficulty_estimate": 528,
+      "tags": [
+        "ビット全探索",
+        "文字の出現回数",
+        "制約からの方針決定"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 12,
-    "self_ac": 10,
+    "total_ac": 13,
+    "self_ac": 11,
     "hint_ac": 2,
     "gave_up": 1,
-    "avg_hint_level_last10": 0.8
+    "avg_hint_level_last10": 0.5
   }
 }
