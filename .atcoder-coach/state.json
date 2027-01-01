@@ -312,13 +312,27 @@
         "混合基数の列挙",
         "オーバーフロー"
       ]
+    },
+    {
+      "id": "abc211_c",
+      "result": "ac",
+      "hint_level": 2,
+      "checks": 3,
+      "assigned_at": "2027-01-01",
+      "finished_at": "2027-01-01",
+      "difficulty_estimate": 559,
+      "tags": [
+        "部分列の数え上げ",
+        "DP",
+        "剰余"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 15,
+    "total_ac": 16,
     "self_ac": 12,
-    "hint_ac": 3,
+    "hint_ac": 4,
     "gave_up": 1,
-    "avg_hint_level_last10": 0.7
+    "avg_hint_level_last10": 0.8
   }
 }
