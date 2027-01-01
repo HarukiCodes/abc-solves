@@ -298,13 +298,27 @@
         "ソート後の完成形と比較",
         "グループ分け"
       ]
+    },
+    {
+      "id": "abc233_c",
+      "result": "ac",
+      "hint_level": 2,
+      "checks": 2,
+      "assigned_at": "2027-01-01",
+      "finished_at": "2027-01-01",
+      "difficulty_estimate": 604,
+      "tags": [
+        "全探索",
+        "混合基数の列挙",
+        "オーバーフロー"
+      ]
     }
   ],
   "stats": {
-    "total_ac": 14,
+    "total_ac": 15,
     "self_ac": 12,
-    "hint_ac": 2,
+    "hint_ac": 3,
     "gave_up": 1,
-    "avg_hint_level_last10": 0.5
+    "avg_hint_level_last10": 0.7
   }
 }
