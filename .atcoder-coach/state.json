@@ -63,7 +63,19 @@
       }
     ]
   },
-  "current_problem": null,
+  "current_problem": {
+    "id": "abc253_c",
+    "contest": "abc253",
+    "task": "c",
+    "title": "Max - Min Query",
+    "url": "https://atcoder.jp/contests/abc253/tasks/abc253_c",
+    "file": "253/C.cpp",
+    "difficulty_estimate": 518,
+    "source": "plan",
+    "assigned_at": "2027-01-01",
+    "hint_level": 0,
+    "checks": 0
+  },
   "review_queue": [
     {
       "id": "abc226_c",
